@@ -48,7 +48,9 @@ export const resumeData = {
         "MongoDB",
         "Tailwind CSS",
         "Netlify",
+        "Render",
       ],
+      liveUrl: "https://bloodconnect-akshay.onrender.com/",
       githubUrl: "https://github.com/Akshay-M-Gupta/BloodConnect-",
     },
     {
@@ -167,6 +169,7 @@ export const resumeData = {
       architectureNote:
         "Component-driven React SPA using Bootstrap UI components and state-managed quiz scoring.",
       techStack: ["React", "JavaScript", "Bootstrap", "HTML", "CSS"],
+      liveUrl: "https://react-quiz-akshay.onrender.com/",
       githubUrl: "https://github.com/Akshay-M-Gupta/React",
     },
     {
