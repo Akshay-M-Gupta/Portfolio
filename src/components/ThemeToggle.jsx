@@ -1,34 +1,27 @@
-"use client";
-
 import { Moon, Sun } from "lucide-react";
 import { useSyncExternalStore } from "react";
 
-type Theme = "light" | "dark";
-
-function subscribe(callback: () => void) {
+function subscribe(callback) {
   window.addEventListener("theme-change", callback);
   return () => window.removeEventListener("theme-change", callback);
 }
 
-function getSnapshot(): Theme {
+function getSnapshot() {
   if (typeof document === "undefined") return "light";
   return document.documentElement.getAttribute("data-theme") === "dark"
     ? "dark"
     : "light";
 }
 
-function getServerSnapshot(): Theme {
+function getServerSnapshot() {
   return "light";
 }
 
-/**
- * Accessible dark/light theme switcher synced with `data-theme` and localStorage.
- */
 export function ThemeToggle() {
   const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   const toggleTheme = () => {
-    const next: Theme = theme === "dark" ? "light" : "dark";
+    const next = theme === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
     try {
       localStorage.setItem("theme", next);

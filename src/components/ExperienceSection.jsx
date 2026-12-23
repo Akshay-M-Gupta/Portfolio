@@ -1,10 +1,6 @@
 import { Briefcase, Calendar, FileCheck2, MapPin } from "lucide-react";
 import { resumeData } from "@/data/resume";
 
-/**
- * Clean vertical timeline displaying internship work experience at Depple Soft Tech
- * with verified completion letter links.
- */
 export function ExperienceSection() {
   return (
     <section

@@ -2,10 +2,6 @@ import { ArrowRight, Mail } from "lucide-react";
 import { resumeData } from "@/data/resume";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 
-/**
- * Above-the-fold conversion-focused hero section introducing Akshay Gupta,
- * primary/secondary CTAs, and social profile links.
- */
 export function HeroSection() {
   const { hero, socials, contact } = resumeData;
 

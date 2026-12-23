@@ -1,10 +1,10 @@
 # Akshay Gupta — Developer Portfolio
 
-![Next.js](https://img.shields.io/badge/Next.js-16.5-black) ![React](https://img.shields.io/badge/React-19-blue) ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-4-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
+![React](https://img.shields.io/badge/React-19-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-f7df1e) ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-4-indigo) ![Vite](https://img.shields.io/badge/Vite-6-646cff)
 
 **Live Site:** [https://portfolioakshaygupta.netlify.app/](https://portfolioakshaygupta.netlify.app/) · **GitHub:** [Akshay-M-Gupta/Portfolio](https://github.com/Akshay-M-Gupta/Portfolio)
 
-Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineering student at Silver Oak University (`2023 – 2027`, CGPA `8.42`) and full-stack MERN & Next.js developer. Features Light & Dark theme switching, category-filterable project cards, internship timeline, technical skills grid, education & NPTEL certification, downloadable PDF resume, and a Netlify-ready contact form.
+Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineering student at Silver Oak University (`2023 – 2027`, CGPA `8.42`) and full-stack MERN developer. Built purely with **React, JavaScript, and Tailwind CSS** (zero TypeScript), featuring Light & Dark theme switching, category-filterable project cards, internship timeline, technical skills grid, education & NPTEL certification, downloadable PDF resume, and a Netlify-ready contact form.
 
 ---
 
@@ -52,10 +52,10 @@ One-click clipboard copy for Email, Phone, and Location, developer profile links
 
 ## Tech Stack
 
-- **Framework:** Next.js 16 (Static Export via `output: "export"`), React 19, TypeScript
+- **Frontend:** React 19, JavaScript (`.js` / `.jsx`), Vite
 - **Styling:** Tailwind CSS 4, custom CSS theme variables (`[data-theme="light" | "dark"]`)
 - **Icons & Fonts:** Lucide React, Google Fonts (`Plus Jakarta Sans`, `Inter`, `JetBrains Mono`)
-- **Hosting:** Netlify (`netlify.toml` publishing `out/`)
+- **Hosting:** Netlify (`netlify.toml` publishing `dist/`)
 
 ## Run Locally
 
@@ -66,13 +66,12 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open `http://localhost:5173`.
 
-### Build & Lint
+### Production Build
 
 ```bash
-npm run lint
 npm run build
 ```
 
-`npm run build` outputs the production static bundle to `out/`.
+`npm run build` outputs the production static bundle to `dist/`.

@@ -5,10 +5,9 @@ import {
   MessageSquare,
   Wrench,
 } from "lucide-react";
-import type { ReactNode } from "react";
 import { resumeData } from "@/data/resume";
 
-const categoryIcons: Record<string, ReactNode> = {
+const categoryIcons = {
   "Frameworks & Libraries": (
     <Layers
       className="h-4 w-4 text-indigo-600 dark:text-indigo-400"
@@ -41,9 +40,6 @@ const categoryIcons: Record<string, ReactNode> = {
   ),
 };
 
-/**
- * Grouped pill badges for fast recruiter scanning of technical and soft skills.
- */
 export function SkillsSection() {
   return (
     <section

@@ -8,9 +8,6 @@ import {
 } from "lucide-react";
 import { resumeData } from "@/data/resume";
 
-/**
- * Education and NPTEL academic certification section.
- */
 export function EducationSection() {
   const { education } = resumeData;
 
@@ -23,7 +20,7 @@ export function EducationSection() {
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
-            Academic Background & Certification
+            Academic Background &amp; Certification
           </p>
           <h2 className="mt-1.5 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Education

@@ -2,9 +2,6 @@ import { ArrowUp, Mail } from "lucide-react";
 import { resumeData } from "@/data/resume";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 
-/**
- * Site footer with brand mark, quick section links, social links, and back-to-top anchor.
- */
 export function Footer() {
   const { brand, navLinks, socials, contact } = resumeData;
 

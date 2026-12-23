@@ -1,19 +1,11 @@
-"use client";
-
 import { ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
 
-interface ClickPulse {
-  id: number;
-  x: number;
-  y: number;
-}
-
-function easeOutCubic(t: number): number {
+function easeOutCubic(t) {
   return 1 - Math.pow(1 - t, 3);
 }
 
-function smoothScrollToY(targetY: number, durationMs = 560) {
+function smoothScrollToY(targetY, durationMs = 560) {
   const prefersReduced =
     window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
   if (prefersReduced) {
@@ -27,7 +19,7 @@ function smoothScrollToY(targetY: number, durationMs = 560) {
 
   const startTime = performance.now();
 
-  const step = (now: number) => {
+  const step = (now) => {
     const elapsed = now - startTime;
     const progress = Math.min(1, elapsed / durationMs);
     window.scrollTo(0, startY + delta * easeOutCubic(progress));
@@ -39,14 +31,10 @@ function smoothScrollToY(targetY: number, durationMs = 560) {
   window.requestAnimationFrame(step);
 }
 
-/**
- * Provides smooth eased anchor scrolling, subtle click-pulse visual feedback,
- * scroll-reveal observation for sections, scroll progress bar, and back-to-top button.
- */
 export function ScrollProgress() {
   const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
-  const [pulses, setPulses] = useState<ClickPulse[]>([]);
+  const [pulses, setPulses] = useState([]);
 
   useEffect(() => {
     let ticking = false;
@@ -75,9 +63,8 @@ export function ScrollProgress() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Smooth eased scrolling for same-page #anchor links
   useEffect(() => {
-    const handleAnchorClick = (event: MouseEvent) => {
+    const handleAnchorClick = (event) => {
       if (
         event.defaultPrevented ||
         event.button !== 0 ||
@@ -89,8 +76,8 @@ export function ScrollProgress() {
         return;
       }
 
-      const target = event.target as HTMLElement | null;
-      const anchor = target?.closest<HTMLAnchorElement>('a[href^="#"]');
+      const target = event.target;
+      const anchor = target?.closest?.('a[href^="#"]');
       if (!anchor) return;
 
       const hash = anchor.getAttribute("href");
@@ -120,20 +107,17 @@ export function ScrollProgress() {
     return () => document.removeEventListener("click", handleAnchorClick);
   }, []);
 
-  // Subtle tactile click-pulse ring on interactive elements
   useEffect(() => {
     const prefersReduced =
       window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
     if (prefersReduced) return;
 
     let nextId = 1;
-    const timers: ReturnType<typeof setTimeout>[] = [];
+    const timers = [];
 
-    const handlePointerDown = (event: PointerEvent) => {
-      const target = event.target as HTMLElement | null;
-      const interactive = target?.closest(
-        "a[href], button:not(:disabled)"
-      );
+    const handlePointerDown = (event) => {
+      const target = event.target;
+      const interactive = target?.closest?.("a[href], button:not(:disabled)");
       if (!interactive) return;
 
       const id = nextId++;
@@ -157,11 +141,8 @@ export function ScrollProgress() {
     };
   }, []);
 
-  // Smooth scroll-reveal for below-the-fold sections
   useEffect(() => {
-    const elements = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-reveal]")
-    );
+    const elements = Array.from(document.querySelectorAll("[data-reveal]"));
     if (elements.length === 0) return;
 
     const revealVisibleNow = () => {
@@ -215,7 +196,6 @@ export function ScrollProgress() {
         />
       </div>
 
-      {/* Tactile click ripple overlay */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-[70] overflow-hidden"

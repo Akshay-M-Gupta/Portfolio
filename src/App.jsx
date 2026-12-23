@@ -8,7 +8,7 @@ import { ProjectsSection } from "@/components/ProjectsSection";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { SkillsSection } from "@/components/SkillsSection";
 
-export default function Home() {
+export default function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <ScrollProgress />

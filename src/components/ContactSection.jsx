@@ -1,5 +1,3 @@
-"use client";
-
 import {
   Check,
   CheckCircle2,
@@ -13,20 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import { resumeData } from "@/data/resume";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 
-interface FormValues {
-  name: string;
-  contact: string;
-  message: string;
-  botField: string;
-}
-
-interface FormErrors {
-  name?: string;
-  contact?: string;
-  message?: string;
-}
-
-async function copyText(value: string): Promise<boolean> {
+async function copyText(value) {
   try {
     if (navigator.clipboard && window.isSecureContext) {
       await navigator.clipboard.writeText(value);
@@ -52,23 +37,19 @@ async function copyText(value: string): Promise<boolean> {
   }
 }
 
-/**
- * Recruiter contact section with one-click copy-to-clipboard actions,
- * toast confirmation, social profile links, and Netlify-ready validated form.
- */
 export function ContactSection() {
   const { contact, socials } = resumeData;
-  const [copiedKey, setCopiedKey] = useState<string | null>(null);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
-  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [copiedKey, setCopiedKey] = useState(null);
+  const [toastMessage, setToastMessage] = useState(null);
+  const toastTimerRef = useRef(null);
 
-  const [values, setValues] = useState<FormValues>({
+  const [values, setValues] = useState({
     name: "",
     contact: "",
     message: "",
     botField: "",
   });
-  const [errors, setErrors] = useState<FormErrors>({});
+  const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
@@ -78,7 +59,7 @@ export function ContactSection() {
     };
   }, []);
 
-  const showToast = (msg: string) => {
+  const showToast = (msg) => {
     setToastMessage(msg);
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(() => {
@@ -87,7 +68,7 @@ export function ContactSection() {
     }, 3200);
   };
 
-  const handleCopy = async (key: string, label: string, value: string) => {
+  const handleCopy = async (key, label, value) => {
     const copied = await copyText(value);
     if (copied) {
       setCopiedKey(key);
@@ -97,8 +78,8 @@ export function ContactSection() {
     }
   };
 
-  const validateForm = (form: FormValues): FormErrors => {
-    const nextErrors: FormErrors = {};
+  const validateForm = (form) => {
+    const nextErrors = {};
     const trimmedName = form.name.trim();
     const trimmedContact = form.contact.trim();
     const trimmedMessage = form.message.trim();
@@ -124,7 +105,7 @@ export function ContactSection() {
     return nextErrors;
   };
 
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const validationErrors = validateForm(values);
     setErrors(validationErrors);

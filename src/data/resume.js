@@ -1,88 +1,4 @@
-export interface NavLink {
-  label: string;
-  href: string;
-}
-
-export type ProjectCategory = "All" | "Full-Stack" | "AI";
-
-export interface ProjectItem {
-  id: string;
-  title: string;
-  role: string;
-  date: string;
-  category: Exclude<ProjectCategory, "All">[];
-  highlights: string[];
-  architectureNote: string;
-  techStack: string[];
-  liveUrl?: string;
-  githubUrl?: string;
-  featured?: boolean;
-}
-
-export interface ExperienceItem {
-  id: string;
-  role: string;
-  company: string;
-  date: string;
-  location: string;
-  highlights: string[];
-  skills: string[];
-  completionLetterUrl?: string;
-}
-
-export interface SkillGroup {
-  category: string;
-  items: string[];
-}
-
-export interface CertificationItem {
-  title: string;
-  issuer: string;
-  subject: string;
-  certificateUrl?: string;
-}
-
-export interface EducationItem {
-  degree: string;
-  institution: string;
-  location: string;
-  duration: string;
-  cgpa: string;
-  certification: CertificationItem;
-}
-
-export interface ResumeData {
-  brand: {
-    monogram: string;
-    fullName: string;
-  };
-  navLinks: NavLink[];
-  resumePdfPath: string;
-  hero: {
-    statusBadge: string;
-    name: string;
-    headline: string;
-    summary: string;
-    primaryCta: { label: string; href: string };
-    secondaryCta: { label: string; href: string };
-  };
-  socials: {
-    github: string;
-    linkedin: string;
-    email: string;
-  };
-  projects: ProjectItem[];
-  experience: ExperienceItem[];
-  skillGroups: SkillGroup[];
-  education: EducationItem;
-  contact: {
-    email: string;
-    phone: string;
-    location: string;
-  };
-}
-
-export const resumeData: ResumeData = {
+export const resumeData = {
   brand: {
     monogram: "AG.",
     fullName: "Akshay Gupta",
@@ -98,9 +14,9 @@ export const resumeData: ResumeData = {
   hero: {
     statusBadge: "Open to Entry-Level Software Developer & Full-Stack Roles",
     name: "Akshay Gupta",
-    headline: "Software Developer · Full-Stack MERN & Next.js",
+    headline: "Software Developer · Full-Stack MERN & React",
     summary:
-      "B.Tech Computer Engineering student at Silver Oak University (CGPA: 8.42) with two software internships at Depple Soft Tech. Building fast, responsive React & Next.js interfaces, RESTful Node.js/Express APIs, role-based MongoDB workflows, and Google Gemini AI web applications.",
+      "B.Tech Computer Engineering student at Silver Oak University (CGPA: 8.42) with two software internships at Depple Soft Tech. Building fast, responsive React interfaces, RESTful Node.js/Express APIs, role-based MongoDB workflows, and Google Gemini AI web applications.",
     primaryCta: { label: "View Projects", href: "#projects" },
     secondaryCta: { label: "Contact Me", href: "#contact" },
   },
@@ -118,15 +34,15 @@ export const resumeData: ResumeData = {
       category: ["Full-Stack"],
       featured: true,
       highlights: [
-        "MERN + TypeScript platform connecting critical blood requests with nearby donors via progressive radius expansion (2.5 -> 30 km).",
+        "MERN platform connecting critical blood requests with nearby donors via progressive radius expansion (2.5 -> 30 km).",
         "Role-based portals for Patients, Donors, Verified Hospitals, Blood Banks, and Nodal Admins with permission-first location sharing.",
-        "Includes ABO/Rh & plasma clinical compatibility engine, live blood bank inventory, multilingual UI (EN/HI/GU), and Monte Carlo simulation lab.",
+        "Includes ABO/Rh & plasma clinical compatibility engine, live blood bank inventory, multilingual UI (EN/HI/GU), and simulation lab.",
       ],
       architectureNote:
-        "React 19 + Vite + Tailwind v4 client paired with Express 5, Mongoose, Vitest integration suite, and Netlify Functions serverless adapter.",
+        "React 19 + Vite + Tailwind CSS v4 client paired with Express 5, Mongoose, Vitest integration suite, and Netlify Functions serverless adapter.",
       techStack: [
         "React",
-        "TypeScript",
+        "JavaScript",
         "Node.js",
         "Express",
         "MongoDB",
@@ -151,12 +67,12 @@ export const resumeData: ResumeData = {
         "MERN architecture with protected JWT routes, MongoDB streak aggregation, Tailwind CSS UI, and Google Gemini prompt integration.",
       techStack: [
         "React",
+        "JavaScript",
         "Node.js",
         "Express",
         "MongoDB",
         "Tailwind CSS",
         "Google Gemini AI",
-        "GitHub",
       ],
       liveUrl: "https://ai-habit-tracker-app.onrender.com/",
       githubUrl: "https://github.com/Akshay-M-Gupta/Ai-habit-Tracker",
@@ -175,7 +91,7 @@ export const resumeData: ResumeData = {
       ],
       architectureNote:
         "Role-based access control (RBAC) separating student submission pipelines from Head of Institution analytics in MongoDB.",
-      techStack: ["React", "Node.js", "Express", "MongoDB", "Vercel"],
+      techStack: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "Vercel"],
       liveUrl: "https://faculty-pulse-two.vercel.app/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/FacultyPulse-Anonymous-Faculty-Feedback-System.",
@@ -189,10 +105,10 @@ export const resumeData: ResumeData = {
       date: "Dec 2025",
       location: "On-site · Himmatnagar",
       highlights: [
-        "Assisted in developing full-stack web applications using React, Node.js, Express, MongoDB, and Next.js.",
+        "Assisted in developing full-stack web applications using React, Node.js, Express, and MongoDB.",
         "Built and integrated RESTful APIs and database models to support core application features.",
       ],
-      skills: ["React", "MongoDB", "Express", "Node.js", "Next.js"],
+      skills: ["React", "JavaScript", "MongoDB", "Express", "Node.js"],
       completionLetterUrl:
         "https://drive.google.com/file/d/1QjRfDp0IELL_dWfZh51It_rOyDIFm8ks/view?usp=drivesdk",
     },
@@ -215,14 +131,7 @@ export const resumeData: ResumeData = {
   skillGroups: [
     {
       category: "Frameworks & Libraries",
-      items: [
-        "React",
-        "Next.js",
-        "Node.js",
-        "Express.js",
-        "Tailwind CSS",
-        "Laravel",
-      ],
+      items: ["React", "Node.js", "Express.js", "Tailwind CSS", "Laravel"],
     },
     {
       category: "Databases",

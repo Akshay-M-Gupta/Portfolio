@@ -1,17 +1,11 @@
-"use client";
-
 import { Download, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { resumeData } from "@/data/resume";
 import { ThemeToggle } from "./ThemeToggle";
 
-/**
- * Sticky top navigation bar with smooth-scroll section links, theme toggle,
- * responsive mobile drawer, and resume download CTA.
- */
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeId, setActiveId] = useState<string>("");
+  const [activeId, setActiveId] = useState("");
 
   useEffect(() => {
     const sectionIds = resumeData.navLinks.map((link) =>
@@ -19,7 +13,7 @@ export function Navbar() {
     );
     const elements = sectionIds
       .map((id) => document.getElementById(id))
-      .filter((el): el is HTMLElement => el !== null);
+      .filter((el) => el !== null);
 
     if (elements.length === 0) return;
 

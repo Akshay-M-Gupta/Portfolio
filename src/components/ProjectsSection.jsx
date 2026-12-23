@@ -1,5 +1,3 @@
-"use client";
-
 import {
   Calendar,
   ChevronDown,
@@ -9,19 +7,14 @@ import {
   Layers,
 } from "lucide-react";
 import { useState } from "react";
-import { type ProjectCategory, resumeData } from "@/data/resume";
+import { resumeData } from "@/data/resume";
 import { GitHubIcon } from "./BrandIcons";
 
-const filterCategories: ProjectCategory[] = ["All", "Full-Stack", "AI"];
+const filterCategories = ["All", "Full-Stack", "AI"];
 
-/**
- * Interactive featured projects showcase with category filtering,
- * expandable architecture highlights, tech tags, and Live Demo links.
- */
 export function ProjectsSection() {
-  const [selectedCategory, setSelectedCategory] =
-    useState<ProjectCategory>("All");
-  const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState("All");
+  const [expandedId, setExpandedId] = useState(null);
 
   const visibleProjects =
     selectedCategory === "All"
@@ -130,9 +123,7 @@ export function ProjectsSection() {
                 <div className="mt-4">
                   <button
                     type="button"
-                    onClick={() =>
-                      setExpandedId(isExpanded ? null : project.id)
-                    }
+                    onClick={() => setExpandedId(isExpanded ? null : project.id)}
                     aria-expanded={isExpanded}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-700 dark:text-indigo-400 dark:hover:text-indigo-300 cursor-pointer"
                   >
