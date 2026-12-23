@@ -10,7 +10,7 @@ import { useState } from "react";
 import { resumeData } from "@/data/resume";
 import { GitHubIcon } from "./BrandIcons";
 
-const filterCategories = ["All", "Full-Stack", "AI"];
+const filterCategories = ["All", "Full-Stack", "AI", "ML & Python", "Frontend / UI"];
 
 export function ProjectsSection() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -72,7 +72,7 @@ export function ProjectsSection() {
       <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
         {visibleProjects.map((project, index) => {
           const isExpanded = expandedId === project.id;
-          const spanFull = visibleProjects.length === 3 && index === 0;
+          const spanFull = visibleProjects.length > 1 && visibleProjects.length % 2 === 1 && index === 0;
           return (
             <article
               key={project.id}

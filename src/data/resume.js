@@ -96,6 +96,92 @@ export const resumeData = {
       githubUrl:
         "https://github.com/Akshay-M-Gupta/FacultyPulse-Anonymous-Faculty-Feedback-System.",
     },
+    {
+      id: "medislot",
+      title: "MediSlot: Smart Appointment Scheduling & No-Show Risk",
+      role: "Full-Stack & ML Developer",
+      date: "Dec 2026",
+      category: ["Full-Stack", "AI", "ML & Python"],
+      featured: true,
+      highlights: [
+        "Research-based Flask and REST API platform for managing medical appointments and estimating no-show risk.",
+        "Supports smarter clinic scheduling through simple analytical dashboards and documented API endpoints.",
+        "Integrates scikit-learn predictive modeling for healthcare appointment analytics.",
+      ],
+      architectureNote:
+        "Python Flask backend serving documented REST endpoints paired with a scikit-learn no-show risk estimation pipeline.",
+      techStack: ["Python", "Flask", "REST API", "scikit-learn", "Machine Learning"],
+      githubUrl:
+        "https://github.com/Akshay-M-Gupta/MediSlot-A-smart-appointment-scheduling-and-no-show-awareness.",
+    },
+    {
+      id: "phishguard",
+      title: "PhishGuard: Phishing Link Detection & Risk Awareness",
+      role: "Full-Stack & ML Developer",
+      date: "Dec 2026",
+      category: ["Full-Stack", "AI", "ML & Python"],
+      featured: true,
+      highlights: [
+        "Django web app that analyzes suspicious URLs and highlights common phishing indicators.",
+        "Explains URL classification and security risk results in clear, beginner-friendly language.",
+        "Uses Python and scikit-learn feature extraction for real-time web security awareness.",
+      ],
+      architectureNote:
+        "Django MVC web app performing URL structural feature extraction and scikit-learn classification with explainable risk indicators.",
+      techStack: ["Python", "Django", "scikit-learn", "Cybersecurity", "Machine Learning"],
+      githubUrl:
+        "https://github.com/Akshay-M-Gupta/PhishGuard-Smart-phishing-link-detection-and-risk-awareness.",
+    },
+    {
+      id: "food-demand-ml",
+      title: "Food Demand Prediction & Waste Management",
+      role: "Full-Stack & ML Developer",
+      date: "Dec 2026",
+      category: ["Full-Stack", "AI", "ML & Python"],
+      featured: true,
+      highlights: [
+        "Research-based Django and Machine Learning app that predicts food demand and analyzes consumption patterns.",
+        "Helps minimize food waste through data-driven forecasting and kitchen preparation planning.",
+        "Powered by Random Forest and scikit-learn demand forecasting models.",
+      ],
+      architectureNote:
+        "Django web interface backed by Random Forest and scikit-learn regression pipelines for canteen demand forecasting.",
+      techStack: ["Python", "Django", "Random Forest", "scikit-learn", "Data Science"],
+      githubUrl:
+        "https://github.com/Akshay-M-Gupta/-Food-Demand-Prediction-and-Waste-Management-",
+    },
+    {
+      id: "react-quiz-app",
+      title: "React Quiz App",
+      role: "Frontend Developer",
+      date: "Feb 2026",
+      category: ["Frontend / UI"],
+      featured: true,
+      highlights: [
+        "Interactive frontend quiz application built with React, JavaScript, Bootstrap, HTML, and CSS.",
+        "Tracks question progression and calculates scored results dynamically in the browser.",
+      ],
+      architectureNote:
+        "Component-driven React SPA using Bootstrap UI components and state-managed quiz scoring.",
+      techStack: ["React", "JavaScript", "Bootstrap", "HTML", "CSS"],
+      githubUrl: "https://github.com/Akshay-M-Gupta/React",
+    },
+    {
+      id: "ui-ux-figma",
+      title: "UI/UX Wireframes & System Design Diagrams",
+      role: "UI/UX & System Designer",
+      date: "Sep 2025",
+      category: ["Frontend / UI"],
+      featured: true,
+      highlights: [
+        "Collection of UML, ER, and DFD system engineering diagrams alongside domain wireframes.",
+        "Covers healthcare, education, and e-commerce system workflows designed in Figma and Markdown.",
+      ],
+      architectureNote:
+        "Structured software design repository containing Figma wireframes, entity-relationship models, and data-flow diagrams.",
+      techStack: ["Figma", "UML", "ERD", "DFD", "UI/UX", "Wireframing"],
+      githubUrl: "https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma",
+    },
   ],
   experience: [
     {
