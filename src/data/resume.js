@@ -111,6 +111,7 @@ export const resumeData = {
       architectureNote:
         "Python Flask backend serving documented REST endpoints paired with a scikit-learn no-show risk estimation pipeline.",
       techStack: ["Python", "Flask", "REST API", "scikit-learn", "Machine Learning"],
+      liveUrl: "https://medislot-akshay.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/MediSlot-A-smart-appointment-scheduling-and-no-show-awareness.",
     },
@@ -129,6 +130,7 @@ export const resumeData = {
       architectureNote:
         "Django MVC web app performing URL structural feature extraction and scikit-learn classification with explainable risk indicators.",
       techStack: ["Python", "Django", "scikit-learn", "Cybersecurity", "Machine Learning"],
+      liveUrl: "https://phishguard-akshay.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/PhishGuard-Smart-phishing-link-detection-and-risk-awareness.",
     },
@@ -147,6 +149,7 @@ export const resumeData = {
       architectureNote:
         "Django web interface backed by Random Forest and scikit-learn regression pipelines for canteen demand forecasting.",
       techStack: ["Python", "Django", "Random Forest", "scikit-learn", "Data Science"],
+      liveUrl: "https://foodwise-demand-planner.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/-Food-Demand-Prediction-and-Waste-Management-",
     },
