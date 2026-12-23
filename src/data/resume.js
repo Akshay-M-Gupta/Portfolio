@@ -76,7 +76,7 @@ export const resumeData = {
         "Tailwind CSS",
         "Google Gemini AI",
       ],
-      liveUrl: "https://ai-habit-tracker-app.onrender.com/",
+      liveUrl: "https://ai-habit-tracker-akshay.onrender.com/",
       githubUrl: "https://github.com/Akshay-M-Gupta/Ai-habit-Tracker",
     },
     {
@@ -89,12 +89,12 @@ export const resumeData = {
       highlights: [
         "Anonymous faculty feedback platform where students submit reviews without revealing their identity.",
         "Separate student and Head of Institution (HOI) workflows with role-based access control.",
-        "Keeps review data confidential and visible only to authorized users. Deployed on Vercel.",
+        "Keeps review data confidential and visible only to authorized users. Deployed on Render.",
       ],
       architectureNote:
         "Role-based access control (RBAC) separating student submission pipelines from Head of Institution analytics in MongoDB.",
-      techStack: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "Vercel"],
-      liveUrl: "https://faculty-pulse-two.vercel.app/",
+      techStack: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "Render"],
+      liveUrl: "https://facultypulse-akshay.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/FacultyPulse-Anonymous-Faculty-Feedback-System.",
     },

@@ -28,7 +28,7 @@ One-click header toggle transitions the entire site to midnight-navy Dark Mode (
 
 ### Step 3 — Featured Projects (`All` / `Full-Stack` / `AI` / `ML & Python` / `Frontend / UI`)
 
-Interactive project showcase featuring all 8 GitHub repositories (**BloodConnect**, **AI Habit Tracker**, **FacultyPulse**, **MediSlot**, **PhishGuard**, **Food Demand Prediction & Waste Management**, **React Quiz App**, and **UI/UX Wireframes & System Design Diagrams**) with category filters, expandable Architecture Notes, tech stack chips, live Render/Vercel demo links (`BloodConnect`, `AI Habit Tracker`, `FacultyPulse`, `MediSlot`, `PhishGuard`, `FoodWise`, `React Quiz App`), and GitHub Source Code links.
+Interactive project showcase featuring all 8 GitHub repositories (**BloodConnect**, **AI Habit Tracker**, **FacultyPulse**, **MediSlot**, **PhishGuard**, **Food Demand Prediction & Waste Management**, **React Quiz App**, and **UI/UX Wireframes & System Design Diagrams**) with category filters, expandable Architecture Notes, tech stack chips, live Render demo links (`BloodConnect`, `AI Habit Tracker`, `FacultyPulse`, `MediSlot`, `PhishGuard`, `FoodWise`, `React Quiz App`), and GitHub Source Code links.
 
 ![Featured Projects Section](docs/screenshots/03-featured-projects.png)
 
