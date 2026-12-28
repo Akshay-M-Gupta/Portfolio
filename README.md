@@ -2,7 +2,8 @@
 
 ![React](https://img.shields.io/badge/React-19-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-f7df1e) ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-4-indigo) ![Vite](https://img.shields.io/badge/Vite-6-646cff)
 
-**Live Site (Render):** [https://portfolio-akshay-y4i6.onrender.com/](https://portfolio-akshay-y4i6.onrender.com/) · **Netlify:** [https://portfolioakshaygupta.netlify.app/](https://portfolioakshaygupta.netlify.app/) · **GitHub:** [Akshay-M-Gupta/Portfolio](https://github.com/Akshay-M-Gupta/Portfolio)
+**Live Site (Render):** [https://portfolio-akshay-y4i6.onrender.com/](https://portfolio-akshay-y4i6.onrender.com/) · 
+**GitHub:** [Akshay-M-Gupta/Portfolio](https://github.com/Akshay-M-Gupta/Portfolio)
 
 Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineering student at Silver Oak University (`2023 – 2027`, CGPA `8.42`) and full-stack MERN developer. Built purely with **React, JavaScript, and Tailwind CSS** (zero TypeScript), featuring Light & Dark theme switching, category-filterable project cards, internship timeline, technical skills grid, education & NPTEL certification, downloadable PDF resume, and a Netlify-ready contact form.
 
