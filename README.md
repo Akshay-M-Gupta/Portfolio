@@ -2,7 +2,7 @@
 
 ![React](https://img.shields.io/badge/React-19-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-f7df1e) ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-4-indigo) ![Vite](https://img.shields.io/badge/Vite-6-646cff)
 
-**Live Website (Netlify):** https://portfolioakshaygupta.netlify.app/  
+**Live Website (Render):** https://portfolio-akshay-y4i6.onrender.com/  
 **GitHub Repository:** https://github.com/Akshay-M-Gupta/Portfolio
 
 Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineering student at Silver Oak University (`2023 – 2027`, CGPA `8.42`) and full-stack developer. Built with **React 19, JavaScript, Vite, and Tailwind CSS 4**, featuring Light & Dark theme switching, category-filterable project cards with expandable architecture/dataset notes, internship timeline, technical skills grid, education & NPTEL certification, downloadable PDF resume (`/resume.pdf`), and a Netlify contact form.
@@ -24,7 +24,7 @@ Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineerin
 
 ## Tech Stack
 - **Frontend:** React 19, JavaScript, Vite 6, Tailwind CSS 4, Lucide React
-- **Hosting:** Netlify (`netlify.toml` publishing `dist/` to https://portfolioakshaygupta.netlify.app/)
+- **Hosting:** Render (`https://portfolio-akshay-y4i6.onrender.com/`, `npm run build` publishing `dist/`)
 
 ## Run Locally & Build
 ```bash
