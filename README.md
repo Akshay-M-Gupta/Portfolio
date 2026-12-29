@@ -22,6 +22,12 @@ Personal developer portfolio for **Akshay Gupta** — B.Tech Computer Engineerin
 
 ---
 
+## Live Screenshots
+![Featured Projects with Live Previews](docs/screenshots/03-featured-projects.png)
+![Portfolio Mobile View](docs/screenshots/06-mobile-hero.png)
+
+---
+
 ## Tech Stack
 - **Frontend:** React 19, JavaScript, Vite 6, Tailwind CSS 4, Lucide React
 - **Hosting:** Render (`https://portfolio-akshay-y4i6.onrender.com/`, `npm run build` publishing `dist/`)
