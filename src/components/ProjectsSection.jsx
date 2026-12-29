@@ -136,9 +136,26 @@ export function ProjectsSection() {
                     )}
                   </button>
                   {isExpanded && (
-                    <p className="mt-2 rounded-xl border border-border/80 bg-surface-muted/60 p-3 text-xs leading-relaxed text-muted-foreground">
-                      {project.architectureNote}
-                    </p>
+                    <div className="mt-2 space-y-1.5 rounded-xl border border-border/80 bg-surface-muted/60 p-3 text-xs leading-relaxed text-muted-foreground">
+                      <p>{project.architectureNote}</p>
+                      {project.developmentLevel && (
+                        <p><strong>Level:</strong> {project.developmentLevel}</p>
+                      )}
+                      {project.datasetMeta && (
+                        <p><strong>Dataset:</strong> {project.datasetMeta}</p>
+                      )}
+                      {project.scopeLimitations && (
+                        <p><strong>Scope &amp; Limitations:</strong> {project.scopeLimitations}</p>
+                      )}
+                      {project.screenshot && (
+                        <img
+                          src={project.screenshot}
+                          alt={`${project.title} live preview`}
+                          className="mt-2 w-full rounded-lg border border-border object-cover"
+                          loading="lazy"
+                        />
+                      )}
+                    </div>
                   )}
                 </div>
               </div>

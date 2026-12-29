@@ -105,52 +105,70 @@ export const resumeData = {
       date: "Dec 2026",
       category: ["Full-Stack", "AI", "ML & Python"],
       featured: true,
+      developmentLevel: "Research-Based Functional MVP (Not Clinically Validated)",
       highlights: [
-        "Research-based Flask and REST API platform for managing medical appointments and estimating no-show risk.",
-        "Supports smarter clinic scheduling through simple analytical dashboards and documented API endpoints.",
-        "Integrates scikit-learn predictive modeling for healthcare appointment analytics.",
+        "Full-stack Flask + SQLite appointment lifecycle system with Patient, Doctor, and Admin portals, double-booking DB constraints, waitlist auto-notifications, simulated reminders, and PDF/CSV reports.",
+        "Trained and evaluated scikit-learn models on 2,000 cleaned, patient-unique records from the Vitória Medical Appointment No-Shows dataset (110,527 original, CC BY-NC-SA 4.0).",
+        "Random Forest (balanced) selected (Validation ROC-AUC: 0.735, Test ROC-AUC: 0.723, Recall: 0.581) with Explainable AI factor attribution and an isolated Try Live Demo (no signup).",
       ],
       architectureNote:
-        "Python Flask backend serving documented REST endpoints paired with a scikit-learn no-show risk estimation pipeline.",
-      techStack: ["Python", "Flask", "REST API", "scikit-learn", "Machine Learning"],
+        "Flask + CSRF/RBAC + SQLite transactional slot locking (uq_active_slot) paired with an 11-feature booking-time ML pipeline, ReportLab PDF export, and documented REST API (/api/v1/predict, /api/v1/models, /api/v1/slots).",
+      datasetMeta:
+        "Kaggle / OpenML Medical Appointment No Shows (110,527 original -> 2,000 patient-unique records; 1,200 train / 400 val / 400 test).",
+      scopeLimitations:
+        "Research-Based Functional MVP; not clinically validated. Predictions support reminders and planning only—never to deny care. Reminders are simulated in-app.",
+      screenshot: "/screenshots/medislot-live.png",
+      techStack: ["Python", "Flask", "SQLite", "scikit-learn", "ReportLab", "REST API"],
       liveUrl: "https://medislot-akshay.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/MediSlot-A-smart-appointment-scheduling-and-no-show-awareness.",
     },
     {
       id: "phishguard",
-      title: "PhishGuard: Phishing Link Detection & Risk Awareness",
-      role: "Full-Stack & ML Developer",
+      title: "PhishGuard: Hybrid Phishing Detection & TLS Security Analyzer",
+      role: "Full-Stack & Cybersecurity / ML Developer",
       date: "Dec 2026",
       category: ["Full-Stack", "AI", "ML & Python"],
       featured: true,
+      developmentLevel: "Research-Based Functional MVP",
       highlights: [
-        "Django web app that analyzes suspicious URLs and highlights common phishing indicators.",
-        "Explains URL classification and security risk results in clear, beginner-friendly language.",
-        "Uses Python and scikit-learn feature extraction for real-time web security awareness.",
+        "Hybrid Django + scikit-learn analyzer combining ML phishing probability with insecure HTTP detection, live SSL/TLS certificate validation (expired, self-signed, hostname mismatch), lookalike detection, RDAP, and PDF/CSV reports.",
+        "Trained on 2,000 domain-unique URLs from the UCI PhiUSIIL Phishing URL Dataset (235,795 original, CC BY 4.0) with zero domain leakage across splits.",
+        "Random Forest achieved 0.818 Test Accuracy, 0.782 F1, and 0.844 ROC-AUC (with dataset www./path bias removed) alongside SSRF/DNS-rebinding protections, non-clickable URL display, and Try Live Demo.",
       ],
       architectureNote:
-        "Django MVC web app performing URL structural feature extraction and scikit-learn classification with explainable risk indicators.",
-      techStack: ["Python", "Django", "scikit-learn", "Cybersecurity", "Machine Learning"],
+        "Django MVC + SQLite scan history with SSRF IP blocking, pinned-IP TLS handshake inspection (no untrusted HTML execution), and Random Forest + Logistic Regression XAI feature attribution.",
+      datasetMeta:
+        "UCI PhiUSIIL Phishing URL Dataset (235,795 original -> 2,000 domain-unique URLs; 1,000 phishing / 1,000 legitimate).",
+      scopeLimitations:
+        "Automated URL and TLS checks cannot certify any site as completely safe. External threat intel requires an optional Safe Browsing API key.",
+      screenshot: "/screenshots/phishguard-live.png",
+      techStack: ["Python", "Django", "scikit-learn", "SSL/TLS", "SSRF Defense", "Cybersecurity"],
       liveUrl: "https://phishguard-akshay.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/PhishGuard-Smart-phishing-link-detection-and-risk-awareness.",
     },
     {
       id: "food-demand-ml",
-      title: "Food Demand Prediction & Waste Management",
+      title: "FoodWise: Food Demand Forecasting & Waste Management",
       role: "Full-Stack & ML Developer",
       date: "Dec 2026",
       category: ["Full-Stack", "AI", "ML & Python"],
       featured: true,
+      developmentLevel: "Research-Based Functional MVP",
       highlights: [
-        "Research-based Django and Machine Learning app that predicts food demand and analyzes consumption patterns.",
-        "Helps minimize food waste through data-driven forecasting and kitchen preparation planning.",
-        "Powered by Random Forest and scikit-learn demand forecasting models.",
+        "Django canteen operations platform with chronological ML demand forecasting, 7-day prep projections, recipe-to-ingredient shortfall planning, negative-stock DB constraints, and PDF/CSV reports.",
+        "Evaluated chronologically on 2,030 real-world weekly meal order records (Weeks 1–145 from Food Demand Forecasting, 456,548 original, ODbL); Gradient Boosting selected (Test MAE: 133.10, RMSE: 215.78, R²: 0.898).",
+        "Separates leftover meals (prepared − consumed) from confirmed discarded waste with verified cost calculations and isolated Try Live Demo without signup.",
       ],
       architectureNote:
-        "Django web interface backed by Random Forest and scikit-learn regression pipelines for canteen demand forecasting.",
-      techStack: ["Python", "Django", "Random Forest", "scikit-learn", "Data Science"],
+        "Django ORM + atomic stock transactions + chronological scikit-learn pipeline (Weeks 1–87 train, 88–116 val, 117–145 test) + ReportLab PDF & CSV exports.",
+      datasetMeta:
+        "Food Demand Forecasting ODbL dataset (456,548 original -> 2,030 chronological weekly records across 145 weeks) + separate demonstration canteen operations DB.",
+      scopeLimitations:
+        "Historical ML dataset reflects meal order demand (not measured plate waste) and omits public holiday/weather labels; canteen waste logs use isolated demo records.",
+      screenshot: "/screenshots/foodwise-live.png",
+      techStack: ["Python", "Django", "scikit-learn", "Gradient Boosting", "SQLite", "ReportLab"],
       liveUrl: "https://foodwise-demand-planner.onrender.com/",
       githubUrl:
         "https://github.com/Akshay-M-Gupta/-Food-Demand-Prediction-and-Waste-Management-",
